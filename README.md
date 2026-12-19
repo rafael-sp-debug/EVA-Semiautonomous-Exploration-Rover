@@ -118,3 +118,10 @@ To replicate this project, you need to manufacture the custom PCBs and assemble 
 4. **Espressif Systems.** (2023). *ESP32 Series Datasheet*. [https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf)
 5. **Semtech Corporation.** (2020). *LoRa Modulation Basics* (AN1200.22). [https://semtech.my.salesforce.com/sfc/p/E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE](https://semtech.my.salesforce.com/sfc/p/E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE)
 6. **Bradski, G.** (2000). *The OpenCV Library*. Dr. Dobb's Journal of Software Tools. [https://opencv.org/](https://opencv.org/)
+
+## License
+
+The code in this repository is MIT, see [LICENSE](LICENSE). The base station backend depends on
+[Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics), which is licensed under AGPL-3.0. If you distribute
+the base station, or offer it as a network service, together with Ultralytics, that combined work must follow the
+AGPL-3.0 terms (or an Ultralytics Enterprise License). The firmware and the other components do not depend on it.
